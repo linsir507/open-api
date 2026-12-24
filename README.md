@@ -15,18 +15,17 @@
 ### 方式 1：酒馆内从 URL 安装（推荐）
 
 1. 打开酒馆 → 顶部 **Extensions / 扩展** 面板 → **Install extension / 安装扩展**
-2. 填本仓库地址：
+2. 填本仓库地址（不带 `.git` 也可以）：
    ```
-   https://github.com/<OWNER>/sillytavern-openapi-provider
+   https://github.com/linsir507/open-api
    ```
-   （`<OWNER>` 替换成仓库实际所属账号；不带 `.git` 也可以）
 3. 装完刷新页面 → 扩展列表出现「Open-API 中转站（供应商预设）」并自动启用
 
 ### 方式 2：手动放文件夹
 
 1. 关掉酒馆
 2. 把本仓库的 `manifest.json`、`index.js` 放进
-   `SillyTavern/public/scripts/extensions/third-party/openapi-provider/`
+   `SillyTavern/public/scripts/extensions/third-party/open-api/`
 3. 重开酒馆 → 扩展列表里出现该扩展
 
 ## 用起来长什么样
@@ -56,7 +55,7 @@
 
 - 装好后刷新 → Source 下拉出现 **Custom Providers → Open-API 中转站** → 选中后 URL 自动是 `https://open-api.vip/v1`，模型下拉只有 6 项
 - F12 Console 应有一行 `[Open-API] 已在「Custom Providers」分组注册供应商`
-- 没出现 → 检查：酒馆版本是否 ≥ 1.20.1；扩展是否启用；文件夹层级是否 `<third-party>/openapi-provider/manifest.json`
+- 没出现 → 检查：酒馆版本是否 ≥ 1.20.1；扩展是否启用；文件夹层级是否 `<third-party>/open-api/manifest.json`
 
 ## 常见问题
 
