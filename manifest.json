@@ -1,0 +1,18 @@
+{
+  "display_name": "Open-API 中转站（供应商预设）",
+  "loading_order": 50,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "author": "Open-API",
+  "version": "1.0.0",
+  "homePage": "https://open-api.vip/",
+  "auto_update": false,
+  "hooks": {
+    "activate": "onActivate",
+    "enable": "onActivate",
+    "disable": "onDisable",
+    "delete": "onDisable",
+    "clean": "onDisable"
+  }
+}
